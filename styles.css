@@ -6,9 +6,13 @@ img {
 }
 
 body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
     padding: 16px;
-    background-image: url(image/background.png);
+    padding-top: 240px;
+    background-image: url(image/background2.png);
     background-size: cover;
 
 }
@@ -25,6 +29,7 @@ button {
     padding: 16px 80px;
     border-radius: 8px;
     cursor: pointer;
+
 }
 
 button:hover {
